@@ -1,0 +1,29 @@
+export interface AdminData {
+  firstName: string
+  lastName: string
+  username: string
+  email: string
+  employeeId: string
+  department?: string
+  position?: string
+  role?: string
+  accessLevel?: string
+  canManageUsers?: boolean
+  canManageInventory?: boolean
+  canViewReports?: boolean
+  canManageSettings?: boolean
+  phoneNumber: string
+  alternatePhone?: string
+  address?: string
+  city?: string
+  state?: string
+  zipCode?: string
+  emergencyContact?: string
+  emergencyPhone?: string
+  notes?: string
+  password?: string
+  confirmPassword?: string
+  accountStatus: string
+  requirePasswordChange: boolean
+  enableTwoFactor: boolean
+}
